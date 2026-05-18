@@ -1,0 +1,9 @@
+{
+  "name": "northman-nutrition-api",
+  "version": "1.0.0",
+  "description": "Secure USDA FoodData Central API proxy for Northman app",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
